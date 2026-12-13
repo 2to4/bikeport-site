@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>BikePort - 排気量で探せる全国バイク駐輪場マップ</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --surface: #f5f5f7;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #0071e3;
+      --border: #d2d2d7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111113;
+        --surface: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --accent: #2997ff;
+        --border: #38383a;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 56px 20px 72px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 32px;
+    }
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .card {
+      display: block;
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 20px;
+      color: inherit;
+      text-decoration: none;
+      border: 1px solid var(--border);
+    }
+    .card:hover {
+      border-color: var(--accent);
+    }
+    .card h2 {
+      margin: 0 0 6px;
+      font-size: 1.08rem;
+      color: var(--accent);
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>BikePort</h1>
+    <p class="lead">排気量で探せる全国バイク駐輪場マップ（iPhone / iPhone Duo / iPad / Mac 対応）</p>
+    <div class="links">
+      <a class="card" href="./support.html">
+        <h2>サポート・FAQ</h2>
+        <p>ピンの見方、よくある質問、お問い合わせ先、データ出典をご確認いただけます。</p>
+      </a>
+      <a class="card" href="./privacy-policy.html">
+        <h2>プライバシーポリシー</h2>
+        <p>位置情報、iCloud 同期、匿名共有データの取り扱いについて説明しています。</p>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
